@@ -58,12 +58,13 @@ I design and build backend services — REST & GraphQL APIs, event-driven micros
 #### 📊 GitHub highlights
 
 <!-- HIGHLIGHTS:START -->
-- 📈 **61 commits** in the last 12 months across **8** active public repositories
+- 📈 **70 commits** in the last 12 months across **8** active public repositories
 - 🐳 **10** projects containerised with Docker / Compose · ⚙️ **2** with GitHub Actions CI/CD · 🧪 **2** with automated tests · 📘 **1** with OpenAPI/Swagger specs
 - ✅ Shipped with Docker + CI + tests: **[Tab-SyncAR](https://github.com/Anshumanformal/Tab-SyncAR)**
 - 🔥 Most active project this year: **[split-trip-AR](https://github.com/Anshumanformal/split-trip-AR)** — 24 commits (CI, tests)
 - 💻 Languages over the last 2 years: JavaScript 80% · PLpgSQL 10% · TypeScript 7% · Python 2% · Shell 1%
 
+<sub>Generated from public GitHub data · last changed 2026-12-20</sub>
 <!-- HIGHLIGHTS:END -->
 
 ---
