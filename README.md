@@ -29,7 +29,7 @@ I design and build backend services — REST & GraphQL APIs, event-driven micros
 
 ### 🚀 Featured projects
 
-<sub>Auto-updated every 6 hours from my most recently active repositories.</sub>
+<sub>Auto-updated every Sunday from my most recently active repositories.</sub>
 
 <!-- FEATURED:START -->
 | Project | What it is | Stack | Last updated |
